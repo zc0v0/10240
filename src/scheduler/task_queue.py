@@ -355,6 +355,16 @@ class TaskQueue:
         with self.lock:
             return len(self.task_index)
     
+    def get_all_tasks(self) -> List[Task]:
+        """
+        获取所有任务
+        
+        Returns:
+            所有任务的列表
+        """
+        with self.lock:
+            return list(self.task_index.values())
+    
     def is_empty(self) -> bool:
         """
         检查队列是否为空
