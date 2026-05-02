@@ -1,0 +1,24 @@
+# 分布式任务调度系统依赖
+# 核心依赖
+tkinter  # GUI界面 (Python标准库)
+datetime  # 时间处理 (Python标准库)
+threading  # 多线程 (Python标准库)
+queue  # 队列 (Python标准库)
+json  # JSON处理 (Python标准库)
+time  # 时间处理 (Python标准库)
+socket  # 网络通信 (Python标准库)
+socketserver  # 网络服务 (Python标准库)
+logging  # 日志 (Python标准库)
+configparser  # 配置文件 (Python标准库)
+hashlib  # 哈希处理 (用于幂等控制)
+uuid  # 唯一ID生成
+collections  # 数据结构
+enum  # 枚举类型
+
+# 数据存储和处理
+sqlite3  # 本地数据库 (Python标准库)
+csv  # CSV处理 (Python标准库)
+
+# 可选增强依赖 (如果需要更高级功能)
+# matplotlib  # 图表绘制 (用于统计报表)
+# pandas  # 数据处理 (用于报表分析)
